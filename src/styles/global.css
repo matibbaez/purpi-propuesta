@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Merriweather", serif; /* Mantenemos la fuente clásica */
+
+  /* PALETA PURPI (Sobriedad & Trayectoria) */
+  --color-brand-dark: #18181b; /* Zinc 950 - Negro Suave */
+  --color-brand-primary: #27272a; /* Zinc 800 - Gris Plomo */
+  
+  --color-accent: #3b82f6; /* Blue 500 - Azul Acero (Solo para detalles) */
+  --color-accent-hover: #2563eb;
+  
+  --color-bg-light: #f4f4f5; /* Zinc 100 - Gris muy clarito */
+}
